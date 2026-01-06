@@ -1,0 +1,10 @@
+mlartifacts/
+mlflow.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+data/processed/
+models/
