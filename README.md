@@ -31,3 +31,4 @@ pip install -r requirements.txt
 uvicorn api.app:app --reload --port 8000 
 curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" -d "{\"age\":50, \"sex\":1, \"cp\":0, \"trestbps\":120, \"chol\":240, \"fbs\":0, \"restecg\":0, \"thalach\":150, \"exang\":0, \"oldpeak\":1.2, \"slope\":2, \"ca\":0, \"thal\":2}" 
 \`\`\` 
+# mlops-heart-project
